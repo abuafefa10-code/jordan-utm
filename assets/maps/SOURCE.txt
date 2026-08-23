@@ -1,0 +1,7 @@
+Jordan geographic outline / governorate map
+Derived from "Jordan governorates blank.svg" by User:Golbez / SVG conversion by User:Jarke, Wikimedia Commons.
+Source page: https://commons.wikimedia.org/wiki/File:Jordan_governorates_blank.svg
+License: CC BY-SA 3.0 (also offered under earlier compatible CC BY-SA/GFDL terms on the source page).
+Modification in this project: raster preview cropped and recolored for Jordan UTM visual presentation; geographic geometry preserved.
+
+A secondary Natural Earth public-domain outline is retained as jordan-accurate.svg for fallback/reference.

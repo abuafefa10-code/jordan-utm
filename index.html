@@ -1,1 +1,100 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page Not Found — Jordan UTM</title><link id="siteFavicon" rel="icon" type="image/png" href="../assets/branding/jordan-utm-favicon.png"><link rel="stylesheet" href="../assets/css/jordanutm.css"></head><body class="dark"><main style="min-height:100vh;display:grid;place-items:center;padding:30px;text-align:center"><div><img src="../assets/branding/jordan-utm-official-logo-512.png" alt="Jordan UTM" style="width:170px;margin:0 auto 24px"><div style="font-size:110px;font-weight:900;color:#1bd4ff;line-height:1">404</div><h1>Airspace route not found.</h1><p style="color:#99b4c6;max-width:550px">The page you requested is not available. Return to the Jordan UTM home page.</p><a class="btn-primary" href="/" style="margin-top:20px">Return Home →</a></div></main><script src="../assets/js/site-global.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jordan UTM — National UTM Platform</title>
+<meta name="description" content="Jordan UTM — a connected digital platform for unmanned aircraft operations, airspace services, traffic monitoring and operational information.">
+<meta property="og:title" content="Jordan UTM">
+<meta property="og:description" content="National UTM Platform">
+<meta id="ogImageMeta" property="og:image" content="assets/images/jordanutm-hero-visual.png">
+<meta name="theme-color" content="#041323">
+<link id="siteFavicon" rel="icon" type="image/png" href="assets/branding/jordan-utm-favicon.png">
+<link rel="stylesheet" href="assets/css/jordanutm.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand official-brand" href="#home" aria-label="Jordan UTM home">
+      <img data-site-logo src="assets/branding/jordan-utm-official-logo-160.png" alt="Jordan UTM official logo">
+      <span class="brand-wordmark"><strong data-bind="settings.siteName">JORDAN UTM</strong><small data-bind="settings.brandSubtitle">UNMANNED TRAFFIC MANAGEMENT</small></span>
+    </a>
+    <nav class="nav-links" id="publicNav" aria-label="Primary"></nav>
+    <a class="nav-cta" data-platform-link href="https://astra-utm-ioc.uas.topsky.thalesdigital.io/drone-flight-requests" target="_blank" rel="noopener noreferrer">Access Platform <span>→</span></a>
+    <button class="mobile-toggle" type="button" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home" data-section-key="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy reveal">
+      <div class="platform-pill"><span class="pulse-dot"></span> <span data-bind="hero.eyebrow">National UTM Platform</span></div>
+      <h1 data-bind="hero.title">Jordan UTM</h1>
+      <p data-bind="hero.description"></p>
+      <div class="hero-actions">
+        <a class="btn-primary" data-hero-primary data-platform-link target="_blank" rel="noopener noreferrer" href="https://astra-utm-ioc.uas.topsky.thalesdigital.io/drone-flight-requests"><span data-bind="hero.primaryLabel">Access Platform</span> →</a>
+        <a class="btn-secondary" data-hero-secondary href="#about"><span data-bind="hero.secondaryLabel">Explore the Platform</span> →</a>
+      </div>
+      <div class="hero-trust" id="heroTrust"></div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-visual-card">
+        <img data-hero-image src="assets/images/jordanutm-hero-visual.png" alt="Drone operations and Jordan airspace visualization">
+        <div class="hero-map-shade" aria-hidden="true"></div>
+        <div class="hero-map-exact" data-visual-key="heroMap" aria-label="Accurate geographic outline of Jordan"><img data-hero-map src="assets/maps/jordan-governorates-accurate.png" alt="Accurate outline map of Jordan"></div>
+        <svg class="flight-route" viewBox="0 0 594 390" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="routeGradient" x1="0" x2="1"><stop offset="0" stop-color="#1bd4ff"/><stop offset=".6" stop-color="#21e4a8"/><stop offset="1" stop-color="#76edff"/></linearGradient></defs>
+          <path id="flightPath" class="route-line" d="M72 300 C145 258 100 180 196 185 S304 278 365 205 S420 96 504 128 S556 240 478 280 S313 329 211 292 S96 210 145 126"/>
+          <circle class="route-node" cx="72" cy="300" r="4"/><circle class="route-node" cx="365" cy="205" r="4"/><circle class="route-node" cx="504" cy="128" r="4"/>
+        </svg>
+        <div class="moving-drone" id="movingDrone" aria-hidden="true"><svg viewBox="0 0 64 64"><g fill="none" stroke="#e5fbff" stroke-width="2.6" stroke-linecap="round"><path d="M22 24h20l5 8-5 8H22l-5-8z"/><path d="M19 25 8 17M45 25l11-8M19 39 8 8M45 39l11 8"/><circle cx="7" cy="16" r="4"/><circle cx="57" cy="16" r="4"/><circle cx="7" cy="48" r="4"/><circle cx="57" cy="48" r="4"/><path d="M32 40v8m-7 0h14"/></g><circle cx="32" cy="32" r="3" fill="#21e4a8"/></svg></div>
+        <div class="telemetry" data-visual-key="heroTelemetry"><div class="telemetry-card"><small data-bind="hero.telemetry.0.label">Airspace Services</small><strong data-bind="hero.telemetry.0.value">Connected · Coordinated</strong></div><div class="telemetry-card"><small data-bind="hero.telemetry.1.label">Platform View</small><strong data-bind="hero.telemetry.1.value">Traffic · Zones · Services</strong></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-strip"><div class="wrap hero-strip-grid" id="highlightGrid"></div></div>
+</section>
+
+<section class="section" id="about" data-section-key="about"><div class="wrap about-grid">
+  <div class="reveal"><span class="eyebrow" data-bind="about.eyebrow"></span><h2 data-bind="about.title"></h2><p class="section-lead" data-bind="about.lead"></p><div class="feature-pills" id="aboutPills"></div></div>
+  <div class="about-visual reveal"><div class="jordan-map accurate-map"><img data-about-map src="assets/maps/jordan-governorates-accurate.png" alt="Accurate outline map of Jordan"></div><span class="map-bubble one" data-bind="about.bubbles.0">Managed airspace</span><span class="map-bubble two" data-bind="about.bubbles.1">Traffic information</span><span class="map-bubble three" data-bind="about.bubbles.2">Connected services</span></div>
+</div></section>
+
+<section class="section capabilities" id="capabilities" data-section-key="capabilities"><div class="wrap">
+  <div class="section-head-row reveal"><div><span class="eyebrow" data-bind="sectionText.capabilities.eyebrow">Core capabilities</span><h2 data-bind="sectionText.capabilities.title">Advanced services across the UTM lifecycle.</h2><p class="section-lead" data-bind="sectionText.capabilities.lead"></p></div><a class="link-arrow" href="#services"><span data-bind="sectionText.capabilities.linkLabel">Explore services</span> →</a></div>
+  <div class="cap-grid" id="capGrid"></div>
+</div></section>
+
+<section class="section dark workflow" id="audiences" data-section-key="audiences"><div class="wrap">
+  <div class="reveal"><span class="eyebrow" data-bind="audiences.eyebrow"></span><h2 data-bind="audiences.title"></h2><p class="section-lead" data-bind="audiences.lead"></p></div>
+  <div class="steps audience-steps" id="audienceItems"></div>
+</div></section>
+
+<section class="section dark" id="operations" data-section-key="benefits" style="padding-top:0"><div class="wrap"><div class="intelligence-grid reveal">
+  <div class="intel-visual" data-radar-host>
+    <div class="radar-media-layer" aria-hidden="true"></div>
+    <div class="radar-media-overlay" aria-hidden="true"></div>
+    <div class="radar-stage" data-visual-key="benefitsRadar">
+      <div class="radar"><div class="radar-sweep"></div></div>
+      <div class="flight-chip fc1"><b>● <span data-radar-label="trafficTitle">TRAFFIC</span></b><br><span data-radar-label="trafficText">Airspace picture</span></div>
+      <div class="flight-chip fc2"><span class="radar-rules-label">● <span data-radar-label="rulesTitle">RULES</span></span><br><span data-radar-label="rulesText">Configured services</span></div>
+      <div class="flight-chip fc3"><span class="radar-data-label">● <span data-radar-label="dataTitle">DATA</span></span><br><span data-radar-label="dataText">Connected systems</span></div>
+    </div>
+  </div>
+  <div class="intel-copy"><span class="eyebrow" data-bind="benefits.eyebrow"></span><h2 data-bind="benefits.title"></h2><p class="section-lead" data-bind="benefits.lead"></p><div class="intel-list" id="benefitItems"></div><a class="btn-primary" data-platform-link target="_blank" rel="noopener noreferrer" href="https://astra-utm-ioc.uas.topsky.thalesdigital.io/drone-flight-requests">Access Platform →</a></div>
+</div></div></section>
+
+<section class="section" id="services" data-section-key="services"><div class="wrap"><span class="eyebrow reveal" data-bind="sectionText.services.eyebrow">Services</span><h2 class="reveal" data-bind="sectionText.services.title"></h2><p class="section-lead reveal" data-bind="sectionText.services.lead"></p><div class="roles-grid" id="servicesGrid"></div></div></section>
+
+<section class="section dark" id="safety" data-section-key="expertise"><div class="wrap"><span class="eyebrow reveal" data-bind="sectionText.expertise.eyebrow">Expertise</span><h2 class="reveal" data-bind="sectionText.expertise.title"></h2><p class="section-lead reveal" data-bind="sectionText.expertise.lead"></p><div class="safety-grid" id="expertiseGrid"></div></div></section>
+
+<section class="section latest-news" id="latestNewsSection" data-section-key="news" hidden><div class="wrap"><div class="section-head-row reveal"><div><span class="eyebrow" data-bind="sectionText.news.eyebrow">News & updates</span><h2 data-bind="sectionText.news.title"></h2><p class="section-lead" data-bind="sectionText.news.lead"></p></div><a class="link-arrow" href="news/"><span data-bind="sectionText.news.linkLabel">View all news</span> →</a></div><div class="news-grid" id="latestNewsGrid"></div></div></section>
+<div id="customBlocks" data-section-key="custom"></div>
+<section class="support-bar" id="support" data-section-key="support"><div class="wrap support-grid"><div class="support-title"><strong data-bind="support.title"></strong><p data-bind="support.text"></p></div><a class="btn-primary" data-platform-link target="_blank" rel="noopener noreferrer" href="https://astra-utm-ioc.uas.topsky.thalesdigital.io/drone-flight-requests">Access Platform →</a></div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-grid">
+  <div class="footer-brand"><div class="footer-brand-lockup"><img data-footer-logo src="assets/branding/jordan-utm-official-logo-512.png" alt="Jordan UTM official logo"><div><strong data-bind="settings.siteName">JORDAN UTM</strong><small data-bind="settings.footerSubtitle">National UTM Platform</small></div></div><p id="footerTagline"></p></div><div id="footerColumns" class="footer-columns-dynamic"></div>
+</div><div class="footer-bottom"><span>© 2026 Jordan UTM. All rights reserved.</span><span>National UTM Platform</span></div></div></footer>
+<script src="assets/js/preview-content.js"></script>
+<script src="assets/js/jordanutm.js"></script>
+</body></html>
