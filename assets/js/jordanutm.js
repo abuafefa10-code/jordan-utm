@@ -8,7 +8,24 @@
   const getPath=(obj,path)=>path.split('.').reduce((v,k)=>v==null?undefined:v[Number.isInteger(+k)?+k:k],obj);
   const esc=(s='')=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeExternal=value=>{try{const u=new URL(String(value||''),location.origin);return u.protocol==='https:'?u.href:null}catch{return null}};
-  const safeMedia=value=>{const s=String(value||'');if(/^\/(assets|uploads)\//.test(s))return s;try{const u=new URL(s,location.origin);return u.origin===location.origin?u.href:null}catch{return null}};
+  const siteBase=location.pathname.includes('/jordan-utm/')?'/jordan-utm/':'/';
+  const safeMedia=value=>{
+    const s=String(value||'').trim();
+    if(!s)return null;
+    if(/^https:\/\//i.test(s)){
+      try{const u=new URL(s);return u.protocol==='https:'?u.href:null}catch{return null}
+    }
+    if(/^\/(assets|uploads)\//.test(s)){
+      return siteBase==='/'?s:siteBase+s.replace(/^\/+/,'');
+    }
+    if(/^(assets|uploads)\//.test(s)){
+      return siteBase+s;
+    }
+    try{
+      const u=new URL(s,location.origin+siteBase);
+      return u.origin===location.origin?u.href:null
+    }catch{return null}
+  };
   const resolveHref=(value,data)=>{const s=String(value||'').trim();if(!s)return'#';if(s==='platform')return safeExternal(data?.settings?.platformUrl)||'#';if(/^#[A-Za-z0-9_-]+$/.test(s)||/^(news|privacy-policy|terms-of-service)\/?/.test(s)||/^\/uploads\//.test(s)||/^mailto:/i.test(s)||/^tel:/i.test(s))return s;try{const u=new URL(s,location.origin);return u.origin===location.origin||u.protocol==='https:'?u.href:'#'}catch{return'#'}};
   const setTextBindings=data=>document.querySelectorAll('[data-bind]').forEach(el=>{const v=getPath(data,el.dataset.bind);if(v!==undefined&&v!==null)el.textContent=String(v)});
   function applyMedia(el,src){const safe=safeMedia(src);if(el&&safe)el.src=safe}
